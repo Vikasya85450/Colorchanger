@@ -4,7 +4,7 @@ export default function({Colors}){
     
     const [color,setColor]=useState('bg-white')
     return(
-        <div className={`${color} w-screen h-screen relative`}>
+        <div className={`${color} w-screen h-[90vh] relative`}>
             <div className="bg-gray-300 h-20 w-full flex absolute justify-evenly bottom-0 items-center px-4 ">
                 {
                     Colors.map((a)=>(
